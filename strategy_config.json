@@ -1,0 +1,212 @@
+{
+  "short": {
+    "display_name": "Short Term",
+    "holding_period": "1-10 trading days",
+    "description": "Fast swing / momentum setup using 1-hour bars.",
+    "data": {
+      "period": "60d",
+      "interval": "1h"
+    },
+    "indicators": {
+      "fast_ma": 20,
+      "slow_ma": 50,
+      "regime_ma": 200,
+      "rsi": 14,
+      "atr": 14,
+      "volume_ma": 20,
+      "breakout_lookback": 20,
+      "support_lookback": 10,
+      "resistance_lookback": 60
+    },
+    "buy": {
+      "constructive_rsi": [
+        48,
+        68
+      ],
+      "acceptable_rsi": [
+        42,
+        72
+      ],
+      "near_fast_ma_atr": 0.8,
+      "near_slow_ma_atr": 1.4,
+      "strong_volume_multiple": 1.3,
+      "normal_volume_multiple": 1.0,
+      "volume_balance_bars": 8,
+      "higher_low_bars": 4,
+      "rr_full_score": 2.0,
+      "rr_partial_score": 1.2,
+      "good_stop_pct": 0.03,
+      "acceptable_stop_pct": 0.05
+    },
+    "risk": {
+      "initial_atr": 1.2,
+      "support_buffer_atr": 0.25,
+      "fallback_atr": 1.5,
+      "max_stop_pct": 0.045,
+      "min_risk_pct": 0.0025,
+      "target_r": [
+        1.0,
+        2.0,
+        3.0
+      ],
+      "trail_atr_after_t2": 1.5,
+      "trail_atr_after_t3": 1.0
+    },
+    "sell": {
+      "rsi_floor": 45,
+      "heavy_red_volume_multiple": 1.4,
+      "pullback_atr": 1.5,
+      "profit_r_for_weakening": 1.5,
+      "extended_r": 2.5,
+      "extended_rsi": 75
+    },
+    "score_weights": {
+      "Trend": 20,
+      "Location": 15,
+      "Momentum": 25,
+      "Volume": 20,
+      "Structure": 15,
+      "RiskReward": 5
+    }
+  },
+  "middle": {
+    "display_name": "Middle Term",
+    "holding_period": "2-12 weeks",
+    "description": "Default swing strategy using daily bars.",
+    "data": {
+      "period": "2y",
+      "interval": "1d"
+    },
+    "indicators": {
+      "fast_ma": 20,
+      "slow_ma": 50,
+      "regime_ma": 200,
+      "rsi": 14,
+      "atr": 14,
+      "volume_ma": 20,
+      "breakout_lookback": 20,
+      "support_lookback": 10,
+      "resistance_lookback": 60
+    },
+    "buy": {
+      "constructive_rsi": [
+        45,
+        65
+      ],
+      "acceptable_rsi": [
+        40,
+        70
+      ],
+      "near_fast_ma_atr": 0.75,
+      "near_slow_ma_atr": 1.5,
+      "strong_volume_multiple": 1.2,
+      "normal_volume_multiple": 1.0,
+      "volume_balance_bars": 5,
+      "higher_low_bars": 5,
+      "rr_full_score": 2.0,
+      "rr_partial_score": 1.2,
+      "good_stop_pct": 0.05,
+      "acceptable_stop_pct": 0.075
+    },
+    "risk": {
+      "initial_atr": 1.5,
+      "support_buffer_atr": 0.35,
+      "fallback_atr": 2.0,
+      "max_stop_pct": 0.12,
+      "min_risk_pct": 0.0025,
+      "target_r": [
+        1.5,
+        2.5,
+        4.0
+      ],
+      "trail_atr_after_t2": 2.0,
+      "trail_atr_after_t3": 1.5
+    },
+    "sell": {
+      "rsi_floor": 45,
+      "heavy_red_volume_multiple": 1.3,
+      "pullback_atr": 2.0,
+      "profit_r_for_weakening": 2.0,
+      "extended_r": 3.0,
+      "extended_rsi": 75
+    },
+    "score_weights": {
+      "Trend": 25,
+      "Location": 20,
+      "Momentum": 20,
+      "Volume": 15,
+      "Structure": 10,
+      "RiskReward": 10
+    }
+  },
+  "long": {
+    "display_name": "Long Term",
+    "holding_period": "3-18 months",
+    "description": "Position strategy using weekly bars and wider risk bands.",
+    "data": {
+      "period": "10y",
+      "interval": "1wk"
+    },
+    "indicators": {
+      "fast_ma": 10,
+      "slow_ma": 20,
+      "regime_ma": 40,
+      "rsi": 14,
+      "atr": 14,
+      "volume_ma": 13,
+      "breakout_lookback": 26,
+      "support_lookback": 13,
+      "resistance_lookback": 52
+    },
+    "buy": {
+      "constructive_rsi": [
+        45,
+        70
+      ],
+      "acceptable_rsi": [
+        40,
+        75
+      ],
+      "near_fast_ma_atr": 1.0,
+      "near_slow_ma_atr": 1.8,
+      "strong_volume_multiple": 1.2,
+      "normal_volume_multiple": 0.9,
+      "volume_balance_bars": 8,
+      "higher_low_bars": 4,
+      "rr_full_score": 2.5,
+      "rr_partial_score": 1.5,
+      "good_stop_pct": 0.08,
+      "acceptable_stop_pct": 0.15
+    },
+    "risk": {
+      "initial_atr": 2.0,
+      "support_buffer_atr": 0.5,
+      "fallback_atr": 2.5,
+      "max_stop_pct": 0.18,
+      "min_risk_pct": 0.005,
+      "target_r": [
+        2.0,
+        3.5,
+        6.0
+      ],
+      "trail_atr_after_t2": 3.0,
+      "trail_atr_after_t3": 2.5
+    },
+    "sell": {
+      "rsi_floor": 42,
+      "heavy_red_volume_multiple": 1.4,
+      "pullback_atr": 2.5,
+      "profit_r_for_weakening": 3.0,
+      "extended_r": 5.0,
+      "extended_rsi": 78
+    },
+    "score_weights": {
+      "Trend": 30,
+      "Location": 25,
+      "Momentum": 15,
+      "Volume": 10,
+      "Structure": 10,
+      "RiskReward": 10
+    }
+  }
+}
